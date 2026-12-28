@@ -42,9 +42,9 @@ button,.btn{font:600 17px/1.2 Barlow,Arial,sans-serif;min-height:48px;padding:12
 ul,ol{list-style:none;margin:0;padding:0}
 .it{display:grid;grid-template-columns:32px minmax(0,1fr);gap:4px 14px;padding:14px 0;border-bottom:1px solid var(--line)}
 .it:first-child{padding-top:2px}.it:last-child{border:0}
-.it input{width:28px;height:28px;margin:0;accent-color:var(--org);cursor:pointer}
-.it label{font-weight:700;font-size:18px;line-height:1.35;cursor:pointer;padding-top:1px}
-.it div{grid-column:2;display:grid;gap:6px}.it.ok label{text-decoration:line-through;text-decoration-thickness:1px;color:var(--soft);font-weight:500}
+.it input[type=checkbox]{width:28px;height:28px;margin:0;accent-color:var(--org);cursor:pointer}
+.it>label,.hd label{font-weight:700;font-size:18px;line-height:1.35;cursor:pointer;padding-top:1px}
+.it>div{grid-column:2;display:grid;gap:6px}.it.ok>label,.it.ok .hd label{text-decoration:line-through;text-decoration-thickness:1px;color:var(--soft);font-weight:500}
 .how{background:var(--pane);padding:10px 14px;border-radius:6px;font-size:16px;max-width:66ch}
 .steps .it{grid-template-columns:44px minmax(0,1fr);padding:22px 0}
 .steps .n{font:700 40px/1 "Barlow Semi Condensed",Arial,sans-serif;color:var(--deep)}
@@ -55,13 +55,19 @@ ul,ol{list-style:none;margin:0;padding:0}
 table{width:100%;border-collapse:collapse;margin-top:18px}th,td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid var(--line)}th{font-size:15px}td a{font-weight:700;white-space:nowrap}.sky td,.sky th{border-color:color-mix(in srgb,var(--ink) 25%,transparent)}td small{font-size:15px;display:block;color:var(--soft)}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:start}.stk{display:grid;gap:14px;justify-items:start}
 .card{background:#fffdf6;color:#1d1410;padding:22px;border-radius:4px;box-shadow:0 2px 0 #0003,0 10px 24px #0002;width:100%;white-space:pre-wrap;font-size:16px;line-height:1.75;overflow-wrap:anywhere;font-family:inherit;margin:0}
-form{display:grid;gap:26px;margin-top:22px}fieldset{border:0;border-top:2px solid var(--ink);margin:0;padding:16px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px 18px}
-legend{font:700 21px/1.2 "Barlow Semi Condensed","Arial Narrow",Arial,sans-serif;padding:0 12px 0 0}form label{display:grid;gap:5px;font-weight:600;font-size:16px;align-content:start}
-form input,form select{font:500 16px/1.3 Barlow,Arial,sans-serif;width:100%;min-height:46px;padding:9px 11px;border:1.5px solid var(--soft);border-radius:6px;background:var(--bg);color:var(--ink)}
-.bk{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px 18px;padding-bottom:14px;border-bottom:1px solid var(--line)}.acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.acts .go{background:var(--org);color:var(--on);border-color:var(--org)}
+.anota{border:2px dashed var(--org);border-radius:6px;padding:12px 14px 14px;margin-top:4px;display:grid;gap:10px}
+.fl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px 16px;align-items:end}.fl label{display:grid;gap:5px;font-weight:600;font-size:16px;line-height:1.3}
+.fl input,.fl select{font:500 16px/1.3 Barlow,Arial,sans-serif;width:100%;min-height:46px;padding:9px 11px;border:1.5px solid var(--soft);border-radius:6px;background:var(--bg);color:var(--ink)}
+@media(min-width:600px){.fl.bk{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1fr)}}
+.bk+.bk{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}.of{font-size:16px}
+details summary{cursor:pointer;font-weight:600;color:var(--deep);padding:8px 0;min-height:40px}figure{margin:8px 0 16px}.rola{overflow-x:auto;background:#d5ebf3;border-radius:6px;padding:12px}.rola img{display:block;width:100%;min-width:560px;height:auto}.rola img.pe{width:240px;min-width:0;margin:auto}figcaption{font-size:15px;margin-top:6px}figcaption small{color:var(--soft);font-size:14px}
+.lem{display:grid;gap:12px;margin-bottom:26px}.lem label{display:flex;gap:10px;align-items:center;font-weight:600;cursor:pointer}.lem input{width:26px;height:26px;flex:none;margin:0;accent-color:var(--org)}
+#rev{margin:20px 0}#rev li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) auto;gap:4px 16px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}#rev span{overflow-wrap:anywhere}#rev .vz{color:var(--soft)}#rev button{min-height:44px;padding:8px 14px;font-size:16px;border-width:1.5px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.acts .go{background:var(--org);color:var(--on);border-color:var(--org)}
 footer{font-size:15px;color:var(--soft)}footer .in{display:grid;gap:12px}footer p{max-width:90ch}
 @media(max-width:760px){.grp,.two{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){#hero .in{grid-template-columns:minmax(0,1fr);gap:0}#hero .t{padding-bottom:20px}#hero svg{width:62%;margin:0 auto;max-height:250px}
+#rev li{grid-template-columns:minmax(0,1fr) auto}#rev b{grid-column:1/-1}
 table thead{display:none}tr{display:grid;padding:12px 0;border-bottom:1px solid var(--line)}td{border:0;padding:2px 0}}
 </style>
 </head>
@@ -104,6 +110,8 @@ table thead{display:none}tr{display:grid;padding:12px 0;border-bottom:1px solid 
 <section id="v-antes" class="band"><div class="in">
 <div class="tools"><div class="seg" role="group" aria-label="Seu celular"><button data-os="i">iPhone</button><button data-os="a">Android</button><button data-os="">Os dois</button></div>
 <div class="prog"><span id="p-t"></span><i><b id="p-b"></b></i></div></div>
+<div class="warn lem"><p>Vá anotando em cada item. No fim, tudo vira um PDF para imprimir. Faça no seu computador, e <strong>nunca escreva senhas nem códigos</strong>.</p>
+<label for="guarda"><input type="checkbox" id="guarda">Guardar minhas anotações neste navegador, para continuar outro dia</label></div>
 <div id="l-antes"></div>
 </div></section>
 
@@ -120,34 +128,16 @@ table thead{display:none}tr{display:grid;padding:12px 0;border-bottom:1px solid 
 </div></section>
 
 <section class="band" id="plano"><div class="in">
-<h2>Monte o seu plano em PDF</h2>
-<p style="margin-top:8px">Preencha o que quiser: o que ficar vazio sai como linha para completar à mão. O PDF traz suas contas no topo, o passo a passo com os links e um cartão para a carteira.</p>
-<p class="warn" style="margin-top:16px">Faça no seu computador, não no celular nem em computador emprestado: PDF salvo só no aparelho vai embora com ele. <strong>Não escreva senhas nem códigos em campo nenhum.</strong></p>
-<form id="f" autocomplete="off">
-<fieldset><legend>Contas</legend>
-<label for="f-google">Conta Google (e-mail)<input id="f-google" type="email" placeholder="nome@gmail.com"></label>
-<label for="f-apple">Conta Apple, se tiver iPhone<input id="f-apple" type="email"></label>
-<label for="f-rec">E-mail de recuperação<input id="f-rec" type="email"></label></fieldset>
-<fieldset><legend>Celular</legend>
-<label for="f-modelo">Marca e modelo<input id="f-modelo"></label>
-<label for="f-num">Número da linha<input id="f-num" type="tel" placeholder="(11) 90000-0000"></label>
-<label for="f-op">Operadora<select id="f-op"><option value="">Escolha</option><option>Vivo</option><option>Claro</option><option>TIM</option><option>Outra</option></select></label>
-<label for="f-imei1">IMEI 1 (disque *#06#)<input id="f-imei1" inputmode="numeric" maxlength="20"></label>
-<label for="f-imei2">IMEI 2, se houver<input id="f-imei2" inputmode="numeric" maxlength="20"></label></fieldset>
-<fieldset><legend>Bancos</legend><div id="bks" style="display:contents"></div></fieldset>
-<fieldset><legend>Quem ajuda</legend>
-<label for="f-cn">Contato de confiança no Celular Seguro<input id="f-cn"></label>
-<label for="f-ct">Telefone do contato<input id="f-ct" type="tel"></label>
-<label for="f-on">Outra pessoa<input id="f-on"></label>
-<label for="f-ot">Telefone<input id="f-ot" type="tel"></label></fieldset>
-<div class="acts"><button class="go" id="c-pdf">Baixar o PDF</button><button type="button" id="c-txt">Copiar em texto</button><button type="button" id="c-limpa">Limpar campos</button><span id="s-pdf" role="status"></span></div>
-</form>
+<h2>Confira e gere o PDF</h2>
+<p style="margin-top:8px">É o que você anotou nos itens acima. O que ficar em branco sai como linha para completar à mão. O PDF traz suas contas no topo, o passo a passo com os links e um cartão para a carteira.</p>
+<ul id="rev"></ul>
+<form id="f"><div class="acts"><button class="go" id="c-pdf">Baixar o PDF</button><button type="button" id="c-txt">Copiar em texto</button><button type="button" id="c-limpa">Limpar anotações</button><span id="s-pdf" role="status"></span></div></form>
 <pre id="txt" class="card" style="margin-top:20px" hidden></pre>
 </div></section>
 </main>
 
 <footer class="band"><div class="in">
-<p><strong>Privacidade.</strong> O que você marca e preenche fica no seu navegador e não é enviado a ninguém. As marcações continuam lá; os campos somem quando você fecha a aba. Desconfie de qualquer cópia desta página que peça CPF, senha ou código.</p>
+<p><strong>Privacidade.</strong> O que você marca e preenche fica no seu navegador e não é enviado a ninguém. As marcações continuam lá. As anotações somem quando você fecha a aba, a não ser que você marque a opção de guardar. Desconfie de qualquer cópia desta página que peça CPF, senha ou código.</p>
 <p><strong>Conferido em 28 de dezembro de 2026.</strong> Telefones e menus mudam: confira os do seu banco ao preencher o cartão. Guia informal, sem ligação com bancos, operadoras ou governo.</p>
 <p id="fontes">Fontes: <a href="https://support.apple.com/pt-br/120837">Apple, iPhone roubado</a>, <a href="https://support.apple.com/pt-br/120340">Apple, Proteção de Dispositivo Roubado</a>, <a href="https://support.google.com/android/answer/15146908?hl=pt-BR">Google, proteção contra roubo</a>, <a href="https://support.google.com/android/answer/6160491?hl=pt-BR">Google, Localizador</a>, <a href="https://faq.whatsapp.com/1007324800132703">WhatsApp</a>, <a href="https://www.gov.br/anatel/pt-br/assuntos/celular-legal/celular-roubado">Anatel</a>, <a href="https://celularseguro.mj.gov.br/">Celular Seguro</a>, <a href="https://www.gov.br/pt-br/servicos/proteger-se-com-o-bc-protege">BC Protege+</a>, <a href="https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Guia_MED.pdf">Banco Central, devolução do Pix</a> e as páginas de atendimento dos bancos. Ponto de partida: as threads de <a href="https://x.com/Brooks_OS/status/2134929425120776320">Brooks</a> e <a href="https://x.com/TextoCriativo/status/2135617917970792707">Rafael Estrela</a> no X.</p>
 </div></footer>
@@ -164,12 +154,12 @@ const ANTES=[
 ['sdp','Ligue a Proteção de Dispositivo Roubado','Mesmo com o código do iPhone, o ladrão não troca a senha da Conta Apple nem vê suas senhas salvas sem o seu rosto ou digital.','Ajustes › Face ID e Código › Proteção de Dispositivo Roubado. Em "Exigir adiamento de segurança", escolha Sempre.','i'],
 ['and','Ligue tudo em Proteção contra roubo','A tela trava sozinha se arrancarem o aparelho da sua mão ou se cortarem a internet, e você pode bloquear de longe só com o número.','Configurações › Google › Todos os serviços › Proteção contra roubo. Ative Detecção de Roubo, Dispositivo Off-line, Bloqueio Remoto e, se aparecer, Confirmação de Identidade.','a'],
 ['tela','Troque a senha da tela por uma forte e diferente da do banco','Muita gente é observada digitando antes do roubo. Se a senha da tela for a do banco, uma entrega a outra.','Seis números ou mais, sem data de nascimento. Na rua, use rosto ou digital e evite digitar.'],
-['imei','Anote o IMEI em papel','É o número que identifica o aparelho para a polícia e a operadora.','Disque *#06#. Celular com dois chips tem dois números: anote ambos.']]],
+['imei','Anote o IMEI','É o número que identifica o aparelho para a polícia e a operadora.','Disque *#06#. Celular com dois chips tem dois números: anote ambos.']]],
 ['No aparelho','Para ele valer pouco na mão de quem levou.',[
 ['buscar','Teste o bloqueio à distância antes de precisar','Descobrir na hora que o recurso estava desligado é tarde demais.','No computador, abra '+L('icloud.com/find')+' (iPhone) ou '+L('android.com/find')+' (Android) e veja se o seu aparelho aparece. Não clique em apagar.'],
-['notif','Esconda o conteúdo das notificações na tela bloqueada','O código do banco que chega por SMS aparece mesmo com o celular travado.','iPhone: Ajustes › Notificações › Mostrar Pré-visualizações › Quando Desbloqueado. Android: Segurança e privacidade › Mais configurações de segurança › Notificações na tela de bloqueio.'],
+['notif','Esconda o conteúdo das notificações na tela bloqueada','O código do banco que chega por SMS aparece mesmo com o celular travado.','iPhone: Ajustes › Notificações › Mostrar Pré-visualizações › Quando Desbloqueado. Android: Configurações › Notificações › Notificações na tela de bloqueio › desligue Mostrar conteúdo sensível. O caminho varia com a marca.'],
 ['controle','Tire a Central de Controle da tela bloqueada','Impede que ativem o modo avião com o celular travado, o que cortaria o rastreio e o bloqueio remoto.','Ajustes › Face ID e Código › Permitir Acesso Quando Bloqueado › desligue Central de Controle.','i'],
-['pin','Ponha um PIN no chip','Sem ele, basta colocar o chip em outro aparelho para receber seus códigos por SMS.','iPhone: Ajustes › Celular › PIN do SIM. Android: Segurança e privacidade › Mais configurações de segurança › Bloqueio do chip. Pergunte à operadora qual é o PIN de fábrica antes: errar três vezes bloqueia o chip.'],
+['pin','Ponha um PIN no chip','Sem ele, basta colocar o chip em outro aparelho para receber seus códigos por SMS.','iPhone: Ajustes › Celular › PIN do SIM. Android: busque "bloqueio do SIM" nas Configurações. Na Samsung: Segurança e privacidade › Mais configurações de segurança. Pergunte à operadora qual é o PIN de fábrica antes: errar três vezes bloqueia o chip.'],
 ['backup','Confirme que o backup está ligado','Com as fotos e conversas salvas, você apaga o aparelho sem pensar duas vezes.','Confira a data do último backup do aparelho e, separadamente, a do WhatsApp.']]],
 ['No e-mail','É a chave-mestra: pelo e-mail se redefine a senha de quase tudo.',[
 ['codigos','Imprima os códigos alternativos do e-mail','São eles que deixam você entrar num computador emprestado, quando o código normal chegaria no celular levado.','Google: Conta › Segurança e login › Verificação em duas etapas › Códigos de backup. Guarde em casa, com os documentos.'],
@@ -178,18 +168,18 @@ const ANTES=[
 ['senhas','Use um gerenciador de senhas e apague as anotadas','Senha em bloco de notas, foto de cartão e documento no WhatsApp são o que se procura primeiro.','Bitwarden, 1Password ou o do próprio celular. Procure por "senha", "cartão" e "CPF" nas notas, fotos e conversas, e apague.'],
 ['avancada','Avançado: entre na Proteção Avançada do Google','É gratuita e exige chave de acesso ou chave física para entrar. Vale para quem é mais visado.','Tenha uma segunda chave fora do celular. Com uma só, no aparelho levado, a recuperação pode demorar dias. '+L('landing.google.com/intl/pt-BR/advancedprotection/','Conhecer o programa')]]],
 ['No banco','Para o que der errado custar pouco.',[
-['limite','Baixe os limites de Pix, TED e cartão','O limite é o teto do prejuízo, inclusive se obrigarem você a transferir.','Reduza no app, com atenção ao limite da noite. Reduzir vale na hora; aumentar leva pelo menos um dia, e essa demora protege você.'],
+['limite','Baixe os limites de Pix, TED e cartão','O limite é o teto do prejuízo, inclusive se obrigarem você a transferir.','Reduza no app, com atenção ao limite da noite. Reduzir vale na hora; aumentar o do Pix leva de 24 a 48 horas, e essa demora protege você.'],
 ['modorua','Procure o modo de rua do seu banco','Vários bancos travam ou reduzem transações fora de casa.','No Nubank chama-se Modo Rua; no Itaú, Modo Protegido. Nos demais, procure em Segurança.'],
 ['credito','Reduza o crédito pré-aprovado','Empréstimo feito na hora é dinheiro que você nem tinha.','Peça ao banco para retirar ou baixar o limite de empréstimo pelo app.'],
 ['bcp','Ative o BC Protege+','Nenhum banco abre conta no seu nome enquanto estiver ligado. É gratuito, do Banco Central.','Entre no Meu BC, em '+L('www.bcb.gov.br/meubc','bcb.gov.br/meubc')+', com gov.br prata ou ouro e verificação em duas etapas.'],
 ['mensal','Uma vez por mês, ligue o celular reserva','App desatualizado ou bateria morta anula o plano inteiro.','Carregue, atualize e abra o banco. Um lembrete no calendário resolve.']]],
 ['No gov.br e no WhatsApp','Um abre serviços do governo no seu nome. O outro é usado para pedir dinheiro aos seus.',[
 ['gov','Cadastre o e-mail de recuperação dentro do app gov.br','O código do gov.br é gerado no celular. Sem esse e-mail, você pode ficar de fora justamente quando precisar do Celular Seguro.','App gov.br › Segurança da conta › Verificação em duas etapas. É um cadastro separado do e-mail comum da conta. Use um que não esteja aberto no celular da rua.'],
-['wa2','Ative a confirmação em duas etapas do WhatsApp','Sem o PIN, ter o seu chip não basta para usar sua conta de imediato em outro aparelho.','WhatsApp › Configurações › Conta › Confirmação em duas etapas. Cadastre também um e-mail.'],
+['wa2','Ative a verificação em duas etapas do WhatsApp','Sem essa senha extra, ter o seu chip não basta para usar sua conta de imediato em outro aparelho.','WhatsApp › Configurações › Conta › Verificação em duas etapas (em versões antigas, Confirmação em duas etapas). Cadastre também um e-mail.'],
 ['trava','Tranque os apps sensíveis com rosto ou digital','Uma segunda porta para quem levar o aparelho já desbloqueado.','iPhone: segure o ícone › Exigir Face ID. No Android, use a trava do próprio app ou o Espaço Privado. Comece por e-mail, WhatsApp, fotos e notas.'],
 ['palavra','Combine uma palavra secreta com a família','Pedido de dinheiro por mensagem, áudio ou vídeo só vale com ela.','Avise principalmente os mais velhos. E nunca a escreva no celular.']]],
 ['Fora da tela','O que funciona quando não há tela nenhuma.',[
-['papel','Preencha o cartão de papel','Preencha os campos mais abaixo, no computador, e gere o PDF.','O PDF fica em casa. O cartão da última página, recortado, vai na carteira.'],
+['papel','Imprima o seu plano','Um guia que só existe no celular vai embora com ele. Gere o PDF no fim desta página.','O PDF fica em casa. O cartão da última página, recortado, vai na carteira.'],
 ['decor','Decore dois números de telefone','Sem a agenda, quase ninguém sabe ligar para casa.','O do seu contato de confiança e o de mais alguém.'],
 ['ensaio','Ensaie uma vez','Dez minutos fingindo que o celular sumiu mostram o que falta.','Deixe o celular em outro cômodo e tente, só com o computador e o cartão, entrar no e-mail e no Celular Seguro. Não envie o alerta de verdade.']]]];
 
@@ -198,7 +188,7 @@ const ROUBO=[
 ['r1','Bloqueie o aparelho',p=>(p!='a'?`<p><b>iPhone:</b> entre com a Conta Apple. Não precisa de código de verificação. Escolha o aparelho e "Marcar como Perdido", sem deixar telefone de contato.</p>${big('https://www.icloud.com/find','Abrir icloud.com/find')}`:'')+(p!='i'?`<p><b>Android:</b> basta o número do telefone, se o Bloqueio Remoto estava ligado. Se não estava, entre no Localizador com a conta Google e escolha "Marcar como perdido".</p>${big('https://android.com/lock','Abrir android.com/lock')}<p>${L('android.com/find','Localizador: android.com/find')}</p>`:'')+`<p class="how">Faça isto <b>antes</b> de bloquear a linha: a ordem chega pela internet do próprio celular, e no Android exige chip ativo. Não funcionou em dois minutos? Siga em frente.</p>`],
 ['r2','Dê o alerta no Celular Seguro',()=>`<p>Entre com seu gov.br ou ligue para seu contato de confiança e peça que ele dê o alerta. Os bancos parceiros e a operadora são avisados de uma vez.</p>${big('https://celularseguro.mj.gov.br/','Abrir Celular Seguro')}<p class="how"><b>Bloqueio Total</b> também inutiliza o aparelho. <b>Modo Recuperação</b> bloqueia linha e bancos, mas deixa o aparelho rastreável se puserem outro chip. Travou no gov.br? Pule para o próximo passo.</p>`],
 ['r3','Ligue para o banco, mesmo que já tenha dado o alerta',()=>`<p>Comece pelo banco que estava aberto no celular. Peça o bloqueio do app, dos cartões e das transferências, e anote o protocolo. Pergunte se houve Pix ou empréstimo.</p><p><a href="#fones" data-f>Ver os telefones</a></p>`],
-['r4','Bloqueie a linha na operadora',()=>`<p>Impede que o ladrão receba seus códigos por SMS em outro aparelho. Peça o bloqueio da <b>linha</b> e do <b>aparelho</b> (IMEI).</p><p>Vivo <a href="tel:1058"><b>1058</b></a> · Claro <a href="tel:1052"><b>1052</b></a> · TIM <a href="tel:1056"><b>1056</b></a> de telefone fixo, ou <b>*144</b> de outro TIM</p>`],
+['r4','Bloqueie a linha na operadora',()=>`<p>Impede que o ladrão receba seus códigos por SMS em outro aparelho. Peça o bloqueio da <b>linha</b> e do <b>aparelho</b> (IMEI).</p><p>Vivo <a href="tel:1058"><b>1058</b></a> · Claro <a href="tel:1052"><b>1052</b></a> · TIM <a href="tel:1056"><b>1056</b></a> de telefone fixo, ou <b>*144</b> de outro TIM</p><p>${L('app.vivo.com.br/web?origin=express','Vivo: bloqueio pela internet')} (pede CPF e biometria em outro celular ou tablet)</p>`],
 ['r5','Troque a senha do e-mail e encerre as sessões',()=>`<p>O e-mail vem antes das redes sociais, porque recupera todas elas. Use um computador ou o celular de alguém próximo, em janela anônima, e saia da conta ao terminar.</p>${big('https://myaccount.google.com/device-activity','Conta Google: aparelhos conectados')}<p>${L('account.apple.com','Conta Apple: account.apple.com')}</p><p class="how">Pediu um código que está no celular levado? Use os códigos alternativos impressos ou o e-mail de recuperação.</p>`],
 ['r6','Avise a família e os grupos',()=>`<p>O golpe do "mudei de número, me faz um Pix" começa em minutos.</p><p class="how" id="aviso">Meu celular foi roubado. Se receber mensagem minha pedindo dinheiro, código ou dados, não sou eu. Não responda e avise os outros. Falo com você por outro número.</p><button id="c-aviso">Copiar aviso</button><span id="s-aviso" role="status"></span>`],
 ['r7','Registre o boletim de ocorrência',()=>`<p>Banco, seguro e operadora vão pedir. Leve hora, local, IMEI e cada transação que não foi sua. Diga se houve ameaça ou se obrigaram você a transferir.</p><p>${L('delegaciadigital.policia-civil.sp.gov.br','São Paulo: Delegacia Digital')}<br>${L('delegaciavirtual.sinesp.gov.br','AC, AL, AM, AP, BA, MA, PI, RN, RO, RR, SE e TO: Delegacia Virtual')}</p><p>Nos demais estados, procure o site da Polícia Civil ou vá à delegacia mais próxima.</p>`],
@@ -216,7 +206,7 @@ const F=[
 ['Itaú',['4004 4828','0800 970 4828'],'Fale "roubo" para ter prioridade. À noite e aos domingos, tente o SAC 24 horas: 0800 728 0728.'],
 ['Nubank',['4020 0185','0800 591 2117'],'Mais rápido pelo site, com CPF e senha do app: '+L('app.nubank.com.br/roubo')],
 ['Santander',['4004 3535','0800 702 3535'],'Também pelo site: '+L('www.santander.com.br/ajuda/seguranca/bloqueio-imediato/','Bloqueio Imediato')],
-['Outro banco',[],'Use o número do verso do cartão. Anote-o hoje no cartão de papel.']];
+['Outro banco',[],'Use o número do verso do cartão. Anote-o hoje no seu plano.']];
 $('t-f').innerHTML=F.map(([n,t,h])=>`<tr><td><b>${n}</b></td><td>${t.map(x=>`<a href="tel:${x.replace(/ /g,'')}">${x}</a>`).join('<br>')}</td><td>${h}</td></tr>`).join('');
 
 let S={d:{},os:''};
@@ -227,9 +217,9 @@ function prog(){const a=ANTES.flatMap(g=>g[2]).filter(x=>show(x[4])),n=a.filter(
   $('p-t').textContent=n==a.length?'Tudo pronto. Refaça o ensaio de tempos em tempos.':`${n} de ${a.length} prontos`;$('p-b').style.width=n/a.length*100+'%'}
 function draw(){
   $('l-antes').innerHTML=ANTES.map(([t,s,l])=>`<section class="grp"><div><h2>${t}</h2><p>${s}</p></div><ul>`+l.filter(x=>show(x[4])).map(([id,a,b,c,o])=>
-   `<li class="it${S.d[id]?' ok':''}"><input type="checkbox" id="${id}"${S.d[id]?' checked':''}><label for="${id}">${a}${o?` (${o=='i'?'iPhone':'Android'})`:''}</label><div><p>${b}</p><p class="how">${c}</p></div></li>`).join('')+'</ul></section>').join('');
-  $('l-roubo').innerHTML=ROUBO.map(([id,a,f],i)=>`<li class="it${S.d[id]?' ok':''}"><span class="n" aria-hidden="true">${i+1}</span><span class="hd"><label for="${id}">${a}</label><input type="checkbox" id="${id}"${S.d[id]?' checked':''}></span><div>${f(S.os)}</div></li>`).join('');
-  document.querySelectorAll('[data-os]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.os==S.os));prog()}
+   `<li class="it${S.d[id]?' ok':''}"><input type="checkbox" id="${id}"${S.d[id]?' checked':''}><label for="${id}">${a}${o?` (${o=='i'?'iPhone':'Android'})`:''}</label><div><p>${b}</p><p class="how">${c}</p>${extra(id)}${campos(id)}</div></li>`).join('')+'</ul></section>').join('');
+  $('l-roubo').innerHTML=ROUBO.map(([id,a,f],i)=>`<li class="it${S.d[id]?' ok':''}"><span class="n" aria-hidden="true">${i+1}</span><span class="hd"><label for="${id}">${a}</label><input type="checkbox" id="${id}"${S.d[id]?' checked':''}></span><div>${f(S.os)}${extra(id)}</div></li>`).join('');
+  document.querySelectorAll('[data-os]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.os==S.os));prog();resumo()}
 function view(top){const r=location.hash=='#roubo';
   $('hero').hidden=r;$('bar').hidden=!r;$('v-roubo').hidden=!r;$('v-antes').hidden=r;$('plano').hidden=r;
   if(top)r?scrollTo(0,0):$('v-antes').scrollIntoView()}
@@ -237,22 +227,77 @@ const go=h=>{if(location.hash!='#'+h)history.replaceState(null,'','#'+h);view(1)
 async function copy(from,msg){const t=$(from).textContent;
   try{await navigator.clipboard.writeText(t);$(msg).textContent='Copiado.'}
   catch(e){getSelection().selectAllChildren($(from));$(msg).textContent='Texto selecionado: copie pelo menu do aparelho.'}}
-document.addEventListener('change',e=>{const c=e.target;if(c.type!='checkbox')return;if(c.checked)S.d[c.id]=1;else delete S.d[c.id];c.closest('.it').classList.toggle('ok',c.checked);save();prog()});
+document.addEventListener('change',e=>{const c=e.target;if(c.type!='checkbox'||!c.closest('.it'))return;if(c.checked)S.d[c.id]=1;else delete S.d[c.id];c.closest('.it').classList.toggle('ok',c.checked);save();prog()});
 document.addEventListener('click',e=>{const b=e.target.closest('button,[data-f]');if(!b)return;
   if(b.dataset.os!=null){S.os=b.dataset.os;save();draw()}
   else if(b.id=='b-roubo')go('roubo');else if(b.id=='b-antes'||b.id=='b-volta')go('antes');
   else if(b.id=='b-zera'){ROUBO.forEach(x=>delete S.d[x[0]]);save();draw()}
-  else if(b.id=='c-txt'){$('txt').textContent=texto();$('txt').hidden=false;copy('txt','s-pdf')}else if(b.id=='c-limpa'){$('f').reset();$('txt').hidden=true;try{sessionStorage.removeItem('plano-v1')}catch(e){}$('s-pdf').textContent='Campos limpos.'}else if(b.id=='c-aviso')copy('aviso','s-aviso');
+  else if(b.id=='c-txt'){$('txt').textContent=texto();$('txt').hidden=false;copy('txt','s-pdf')}else if(b.id=='c-limpa'){P={};guarda();draw();$('txt').hidden=true;$('s-pdf').textContent='Anotações apagadas deste navegador.'}else if(b.id=='c-aviso')copy('aviso','s-aviso');
+  else if(b.dataset.ir){const i=$(b.dataset.ir).closest('.it');i.scrollIntoView({block:'start'});([...i.querySelectorAll('[data-p]')].find(x=>!x.value)||i.querySelector('[data-p]')).focus({preventScroll:true})}
   else if('f' in b.dataset){e.preventDefault();$('fones').scrollIntoView()}});
 addEventListener('hashchange',()=>view(1));
-// ---- Plano em PDF. Os campos vivem só nesta aba (sessionStorage); nunca há campo de senha.
+// ---- Campos: cada um mora no item em que a pessoa resolve aquilo. P guarda os valores; nunca há campo de senha.
 const NB=4, OPT={Vivo:'1058',Claro:'1052',TIM:'1056 (fixo) ou *144 (outro TIM)'};
-$('bks').innerHTML=Array.from({length:NB},(_,i)=>`<div class="bk"><label for="b-n${i}">Banco ${i+1}<input id="b-n${i}" list="lb"></label><label for="b-t${i}">Telefone<input id="b-t${i}"></label><label for="b-o${i}">Onde está o app<select id="b-o${i}"><option value="">Escolha</option><option>Celular de casa</option><option>Celular da rua</option><option>Nos dois</option></select></label></div>`).join('')+`<datalist id="lb">${F.slice(0,-1).map(x=>`<option value="${x[0]}">`).join('')}</datalist>`;
-const V=i=>$(i).value.trim(), FL=()=>[...$('f').querySelectorAll('input,select')];
-try{const o=JSON.parse(sessionStorage.getItem('plano-v1'));for(const k in o)if($(k))$(k).value=o[k]}catch(e){}
-$('f').addEventListener('input',e=>{const m=/^b-n(\d)$/.exec(e.target.id);
-  if(m){const b=F.find(x=>x[0].toLowerCase()==e.target.value.trim().toLowerCase()),t=$('b-t'+m[1]);if(b&&b[1].length)t.value=b[1].join(' / ');else if(F.some(x=>x[1].length&&x[1].join(' / ')==t.value))t.value=''}
-  try{sessionStorage.setItem('plano-v1',JSON.stringify(Object.fromEntries(FL().map(x=>[x.id,x.value]))))}catch(e){}});
+let P={}, G=false;
+try{G=!!localStorage.getItem('plano-v1');P=JSON.parse(sessionStorage.getItem('plano-v1')||localStorage.getItem('plano-v1'))||{}}catch(e){}
+const V=i=>(P[i]||'').trim();
+const guarda=()=>{const t=JSON.stringify(P);try{sessionStorage.setItem('plano-v1',t);G?localStorage.setItem('plano-v1',t):localStorage.removeItem('plano-v1')}catch(e){}};
+// [id, rótulo, tipo, dica, aparelho]
+const CAMPOS={
+emailrec:[['f-google','Sua conta Google','email','nome@gmail.com'],['f-apple','Sua Conta Apple','email','','i'],['f-rec','E-mail de recuperação que você cadastrou','email']],
+cs:[['f-modelo','Marca e modelo do celular'],['f-num','Número da linha','tel','(11) 90000-0000'],['f-op','Operadora',['Vivo','Claro','TIM','Outra']],['f-cn','Contato de confiança'],['f-ct','Telefone do contato','tel']],
+imei:[['f-imei1','IMEI 1','num'],['f-imei2','IMEI 2, se houver','num']],
+decor:[['f-on','Mais alguém que você decorou'],['f-ot','Telefone dessa pessoa','tel']]};
+const esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const campo=([id,r,t,d])=>`<label for="${id}">${r}`+(Array.isArray(t)?`<select id="${id}" data-p><option value="">Escolha</option>${t.map(x=>`<option${P[id]==x?' selected':''}>${x}</option>`).join('')}</select>`
+  :`<input id="${id}" data-p autocomplete="off" ${t=='num'?'inputmode="numeric" maxlength="20"':`type="${t&&t!='lista'?t:'text'}"`}${t=='lista'?' list="lb"':''}${d?` placeholder="${d}"`:''} value="${esc(P[id]||'')}">`)+'</label>';
+const banco=i=>`<div class="fl bk">${[['b-n'+i,'Banco '+(i+1),'lista'],['b-t'+i,'Telefone','tel'],['b-o'+i,'Onde está o app',['Celular de casa','Celular da rua','Nos dois']]].map(campo).join('')}</div>`;
+const nb=()=>Math.min(NB,Math.max(1,...Array.from({length:NB},(_,i)=>V('b-n'+i)||V('b-t'+i)?i+2:1)));
+const campos=id=>id=='reserva'?`<div class="anota"><b>Anote aqui</b><div id="bks">${Array.from({length:nb()},(_,i)=>banco(i)).join('')}</div></div>`
+  :CAMPOS[id]?`<div class="anota"><b>Anote aqui</b><div class="fl">${CAMPOS[id].filter(c=>show(c[4])).map(campo).join('')}</div></div>`:'';
+document.body.insertAdjacentHTML('beforeend',`<datalist id="lb">${F.slice(0,-1).map(x=>`<option value="${x[0]}">`).join('')}</datalist>`);
+document.addEventListener('input',e=>{const c=e.target;if(!('p' in c.dataset))return;P[c.id]=c.value;
+  const m=/^b-[nt](\d)$/.exec(c.id);
+  if(m){const i=+m[1];
+    if(c.id[2]=='n'){const b=F.find(x=>x[0].toLowerCase()==c.value.trim().toLowerCase()),t=$('b-t'+i);
+      if(b&&b[1].length)t.value=b[1].join(' / ');else if(F.some(x=>x[1].length&&x[1].join(' / ')==t.value))t.value='';P[t.id]=t.value}
+    while($('bks').children.length<nb())$('bks').insertAdjacentHTML('beforeend',banco($('bks').children.length))}
+  guarda();resumo()});
+$('guarda').checked=G;$('guarda').addEventListener('change',e=>{G=e.target.checked;guarda()});
+
+// ---- Ajuda oficial (vai também no PDF) e telas. Print novo: arquivo em telas/ e uma linha em TELAS, com autor.
+const MJ='gov.br/mj, <a href="https://creativecommons.org/licenses/by-nd/3.0/deed.pt_BR" target="_blank" rel="noopener">CC BY-ND 3.0</a>', GM='https://www.gov.br/mj/pt-br/acesso-a-informacao/acoes-e-programas/celular-seguro/';
+const AP='https://support.apple.com/pt-br/',GO='https://support.google.com/';
+const AJUDA={
+emailrec:[['Google: opções de recuperação',GO+'accounts/answer/183723?hl=pt-BR']],
+cs:[['Celular Seguro: registrar telefone',GM+'registrar-telefone'],['Celular Seguro: pessoa de confiança',GM+'tutorial-1']],
+sdp:[['Apple: Proteção de Dispositivo Roubado, com a tela',AP+'120340']],
+and:[['Google: Proteção contra roubo',GO+'android/answer/15146908?hl=pt-BR']],
+notif:[['Apple: Tela Bloqueada',AP+'guide/iphone/iphcd5c65ccf/ios','i'],['Google: notificações no Android',GO+'android/answer/9079661?hl=pt-BR','a']],
+controle:[['Apple: recursos da Tela Bloqueada',AP+'guide/iphone/iph9a2a69136/ios']],
+pin:[['Apple: PIN do SIM',AP+'118228','i']],
+codigos:[['Google: códigos alternativos',GO+'accounts/answer/1187538?hl=pt-BR']],
+limite:[['Banco Central: limites do Pix','https://www.bcb.gov.br/estabilidadefinanceira/pix-sobre']],
+wa2:[['WhatsApp: verificação em duas etapas','https://faq.whatsapp.com/1920866721452534/?locale=pt_BR']],
+trava:[['Apple: bloquear um app',AP+'guide/iphone/iph00f208d05/ios','i']],
+r2:[['Celular Seguro: emitir alerta',GM+'emitir-alerta']]};
+const TELAS={
+cs:[['celular-seguro-registrar.png','Registrar telefone: botão na tela inicial, "Cadastrar telefone" e o formulário.',MJ],['celular-seguro-confianca.png','Pessoa de confiança: botão na tela inicial, "Cadastrar Contato" e os dados dela.',MJ]],
+r2:[['celular-seguro-alerta.png','Emitir Alerta, depois "Meus telefones" ou "Pessoa de confiança", e o aparelho.',MJ],['celular-seguro-modos.png','A escolha entre Modo Recuperação e Bloqueio Total.',MJ]]};
+const oficiais=id=>(AJUDA[id]||[]).filter(x=>show(x[2]));
+const extra=id=>{const a=oficiais(id),t=TELAS[id];
+  return (a.length?`<p class="of">Passo a passo oficial: ${a.map(([n,h])=>`<a href="${h}" target="_blank" rel="noopener">${n}</a>`).join(' · ')}</p>`:'')
+   +(t?`<details><summary>Ver as telas</summary>${t.map(([f,l,c])=>`<figure><div class="rola"><img src="telas/${f}" alt="${esc(l)}" loading="lazy"${/modos/.test(f)?' class="pe"':''}></div><figcaption>${l} <small>Fonte: ${c}</small></figcaption></figure>`).join('')}</details>`:'')};
+
+// ---- Revisão no fim: mostra o que foi anotado e leva de volta ao que falta
+function resumo(){const j=(...x)=>x.filter(Boolean).join(', ');
+  $('rev').replaceChildren(...[['Conta Google',V('f-google'),'emailrec'],...(show('i')||V('f-apple')?[['Conta Apple',V('f-apple'),'emailrec']]:[]),['E-mail de recuperação',V('f-rec'),'emailrec'],
+   ['Celular',j(V('f-modelo'),V('f-num'),V('f-op')),'cs'],['IMEI',j(V('f-imei1'),V('f-imei2')),'imei'],['Bancos',bancos().map(b=>b.n||b.t).join(', '),'reserva'],
+   ['Contato de confiança',j(V('f-cn'),V('f-ct')),'cs'],['Outra pessoa',j(V('f-on'),V('f-ot')),'decor']].map(([k,v,id])=>{
+    const l=document.createElement('li'),b=document.createElement('b'),s=document.createElement('span'),a=document.createElement('button');
+    b.textContent=k;s.textContent=v||'em branco';if(!v)s.className='vz';a.type='button';a.dataset.ir=id;a.textContent=v?'Mudar':'Preencher';a.setAttribute('aria-label',a.textContent+' '+k);l.append(b,s,a);return l}))}
+
+// ---- Plano em PDF
 const bancos=()=>Array.from({length:NB},(_,i)=>({n:V('b-n'+i),t:V('b-t'+i),o:V('b-o'+i)})).filter(b=>b.n||b.t);
 const ou=(v,n=26)=>v||'_'.repeat(n);
 const oper=()=>V('f-op')=='Outra'?'Operadora: '+ou(''):V('f-op')?`${V('f-op')}: ${OPT[V('f-op')]}`:'Vivo 1058 · Claro 1052 · TIM 1056 (fixo) ou *144 (outro TIM)';
@@ -283,7 +328,7 @@ IMEI 2: ${ou(V('f-imei2'))}
 Outra pessoa: ${ou(V('f-on'))} ${ou(V('f-ot'),16)}`}
 
 let lib;const jspdf=()=>lib||(lib=new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';s.onload=()=>ok(self.jspdf.jsPDF);s.onerror=()=>{lib=null;s.remove();no(Error('lib'))};document.head.append(s)}));
-$('f').addEventListener('focusin',()=>jspdf().catch(()=>{}),{once:true});
+document.addEventListener('focusin',e=>{if('p' in e.target.dataset)jspdf().catch(()=>{})});
 // Só letras que a fonte padrão do PDF conhece
 const lim=t=>String(t).replace(/[›→]/g,'>').replace(/[“”]/g,'"').replace(/[‘’]/g,"'").replace(/[–—]/g,'-').replace(/[^\x20-\x7e\xa0-\xff]/g,'');
 // HTML fixo da página -> blocos de trechos {t,b,h}; dado digitado nunca passa por aqui
@@ -336,10 +381,10 @@ async function pdf(){const J=await jspdf(),d=new J({unit:'mm',format:'a4'}),X=18
   T('Guarde em casa: esta folha lista suas contas. Não anote senhas aqui. Na carteira, leve só o cartão da última página.',X,W,9.5,{c:CZ});
   // Guia completo
   nova();h2('Passo a passo completo');
-  ROUBO.forEach(([id,t,f],i)=>{cabe(22);T(`${i+1}. ${t}`,X,W,13,{b:1});y+=.8;blocos(f(S.os)).forEach(l=>{linha(l,X+6,W-6,10.5);y+=.9});y+=3});
+  ROUBO.forEach(([id,t,f],i)=>{cabe(22);T(`${i+1}. ${t}`,X,W,13,{b:1});y+=.8;blocos(f(S.os)).forEach(l=>{linha(l,X+6,W-6,10.5);y+=.9});oficiais(id).forEach(([n,h])=>{linha([{t:n,h}],X+6,W-6,10.5);y+=.9});y+=3});
   h2('Telefones dos bancos');F.forEach(([b,t,h])=>{cabe(12);linha([{t:b,b:1},{t:t.length?': ':''},...(t.length?tels(t.join(' / ')):[])],X,W,10.5);blocos(h).forEach(l=>linha(l,X,W,9.5,{c:CZ}));y+=2});
   y+=6;h2('O que preparar antes');
-  ANTES.forEach(([t,,l])=>{cabe(28);y+=2;T(t,X,W,14,{b:1});y+=1.5;l.filter(x=>show(x[4])).forEach(([id,a,b,c,o])=>{cabe(20);caixa(X,S.d[id]);linha([{t:a+(o?` (${o=='i'?'iPhone':'Android'})`:'')}],X+7,W-7,11,{b:1});y+=.4;T(b,X+7,W-7,10);blocos(c).forEach(q=>linha(q,X+7,W-7,10,{c:CZ}));y+=2.6})});
+  ANTES.forEach(([t,,l])=>{cabe(28);y+=2;T(t,X,W,14,{b:1});y+=1.5;l.filter(x=>show(x[4])).forEach(([id,a,b,c,o])=>{cabe(20);caixa(X,S.d[id]);linha([{t:a+(o?` (${o=='i'?'iPhone':'Android'})`:'')}],X+7,W-7,11,{b:1});y+=.4;T(b,X+7,W-7,10);blocos(c).forEach(q=>linha(q,X+7,W-7,10,{c:CZ}));oficiais(id).forEach(([n,h])=>linha([{t:n,h}],X+7,W-7,10));y+=2.6})});
   y+=3;blocos('<p>'+$('fontes').innerHTML+'</p>').forEach(l=>linha(l,X,W,8.5,{c:CZ}));T('Telefones e menus conferidos em 28 de dezembro de 2026.',X,W,8.5,{c:CZ});
   // Cartão da carteira: sem e-mails nem número da linha
   const c=[[{t:'MEU CELULAR FOI LEVADO',b:1}],
